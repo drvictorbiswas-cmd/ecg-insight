@@ -1,8 +1,0 @@
-{
-  "../node_modules/.pnpm/next@16.4.6_@babel+core@7.29.13_supports-color@7.2.0__@types+node@20.19.43_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts": {
-    "id": "../node_modules/.pnpm/next@16.4.6_@babel+core@7.29.13_supports-color@7.2.0__@types+node@20.19.43_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/next/dist/client/dev/hot-reloader/app/web-socket.js -> @vercel/turbopack-ecmascript-runtime/browser/dev/hmr-client/hmr-client.ts",
-    "files": [
-      "static/chunks/_app-pages-browser_node_modules_pnpm_next_16_4_6__babel_core_7_29_13_supports-color_7_2_0___t-762aa2.js"
-    ]
-  }
-}

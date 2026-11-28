@@ -1,3 +1,0 @@
-{"timestamp":"00:00:08.739","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:08.741","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable."}
-{"timestamp":"00:00:15.160","source":"Server","level":"LOG","message":"○ Compiling /page ..."}
