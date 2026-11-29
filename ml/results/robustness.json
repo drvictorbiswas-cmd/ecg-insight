@@ -1,0 +1,152 @@
+{
+  "model": "ecg-insight-superclass-gbm",
+  "n_records": 186,
+  "fold": 10,
+  "seconds": 854.7,
+  "conditions": {
+    "clean": {
+      "macro_auroc": 0.9151,
+      "per_class": {
+        "NORM": 0.9684,
+        "MI": 0.9027,
+        "STTC": 0.9048,
+        "CD": 0.8818,
+        "HYP": 0.918
+      },
+      "delta_vs_clean": {
+        "NORM": 0.0,
+        "MI": 0.0,
+        "STTC": 0.0,
+        "CD": 0.0,
+        "HYP": 0.0
+      },
+      "failures": 0
+    },
+    "powerline_50hz": {
+      "macro_auroc": 0.9191,
+      "per_class": {
+        "NORM": 0.971,
+        "MI": 0.9042,
+        "STTC": 0.9097,
+        "CD": 0.8857,
+        "HYP": 0.925
+      },
+      "delta_vs_clean": {
+        "NORM": 0.0026,
+        "MI": 0.0015,
+        "STTC": 0.0049,
+        "CD": 0.0039,
+        "HYP": 0.007
+      },
+      "failures": 0
+    },
+    "baseline_wander": {
+      "macro_auroc": 0.9163,
+      "per_class": {
+        "NORM": 0.97,
+        "MI": 0.9084,
+        "STTC": 0.9082,
+        "CD": 0.8864,
+        "HYP": 0.9083
+      },
+      "delta_vs_clean": {
+        "NORM": 0.0016,
+        "MI": 0.0057,
+        "STTC": 0.0034,
+        "CD": 0.0046,
+        "HYP": -0.0097
+      },
+      "failures": 0
+    },
+    "emg_noise": {
+      "macro_auroc": 0.9112,
+      "per_class": {
+        "NORM": 0.9683,
+        "MI": 0.8953,
+        "STTC": 0.9016,
+        "CD": 0.8741,
+        "HYP": 0.9167
+      },
+      "delta_vs_clean": {
+        "NORM": -0.0001,
+        "MI": -0.0074,
+        "STTC": -0.0032,
+        "CD": -0.0077,
+        "HYP": -0.0013
+      },
+      "failures": 0
+    },
+    "gain_low": {
+      "macro_auroc": 0.8936,
+      "per_class": {
+        "NORM": 0.9559,
+        "MI": 0.9068,
+        "STTC": 0.8801,
+        "CD": 0.8559,
+        "HYP": 0.8694
+      },
+      "delta_vs_clean": {
+        "NORM": -0.0125,
+        "MI": 0.0041,
+        "STTC": -0.0247,
+        "CD": -0.0259,
+        "HYP": -0.0486
+      },
+      "failures": 0
+    },
+    "gain_high": {
+      "macro_auroc": 0.9098,
+      "per_class": {
+        "NORM": 0.9606,
+        "MI": 0.9107,
+        "STTC": 0.8976,
+        "CD": 0.876,
+        "HYP": 0.9041
+      },
+      "delta_vs_clean": {
+        "NORM": -0.0078,
+        "MI": 0.008,
+        "STTC": -0.0072,
+        "CD": -0.0058,
+        "HYP": -0.0139
+      },
+      "failures": 0
+    },
+    "downsample_50hz": {
+      "macro_auroc": 0.9025,
+      "per_class": {
+        "NORM": 0.951,
+        "MI": 0.863,
+        "STTC": 0.885,
+        "CD": 0.9083,
+        "HYP": 0.9054
+      },
+      "delta_vs_clean": {
+        "NORM": -0.0174,
+        "MI": -0.0397,
+        "STTC": -0.0198,
+        "CD": 0.0265,
+        "HYP": -0.0126
+      },
+      "failures": 0
+    },
+    "clipped": {
+      "macro_auroc": 0.9095,
+      "per_class": {
+        "NORM": 0.9714,
+        "MI": 0.9161,
+        "STTC": 0.8824,
+        "CD": 0.881,
+        "HYP": 0.8968
+      },
+      "delta_vs_clean": {
+        "NORM": 0.003,
+        "MI": 0.0134,
+        "STTC": -0.0224,
+        "CD": -0.0008,
+        "HYP": -0.0212
+      },
+      "failures": 0
+    }
+  }
+}
