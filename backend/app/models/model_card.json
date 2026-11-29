@@ -1,0 +1,49 @@
+{
+  "name": "ecg-insight-superclass",
+  "version": "1.1.0",
+  "trained": true,
+  "served": "cnn-1d-resnet (ONNX), with the gradient-boosted feature model as fallback",
+  "models": {
+    "cnn": {
+      "type": "1-D ResNet (1.17M parameters) over the raw 12-lead waveform",
+      "artifact": "ecg_cnn.onnx",
+      "auroc_test": {
+        "NORM": 0.9409,
+        "MI": 0.938,
+        "STTC": 0.9354,
+        "CD": 0.9154,
+        "HYP": 0.8657
+      },
+      "macro_auroc_test": 0.9191,
+      "calibration": "per-class isotonic regression fitted on fold 9",
+      "input": "12 leads x 10 s at 100 Hz, median-centred per lead, one robust gain per record"
+    },
+    "features_gbm": {
+      "type": "HistGradientBoosting (one-vs-rest) over 139 measurement features + isotonic calibration",
+      "artifact": "ecg_superclass.joblib",
+      "auroc_test": {
+        "NORM": 0.9307,
+        "MI": 0.9179,
+        "STTC": 0.9158,
+        "CD": 0.8894,
+        "HYP": 0.8932
+      },
+      "macro_auroc_test": 0.9094
+    }
+  },
+  "trained_at": "2026-11-28T21:33:00Z",
+  "dataset": "PTB-XL 1.0.3 (records100, 100 Hz)",
+  "folds": {
+    "train": "1-8",
+    "val": "9",
+    "test": "10"
+  },
+  "intended_use": "Clinical decision support for 12-lead ECG triage. Not a diagnosis.",
+  "limitations": [
+    "Trained on PTB-XL (single-centre German cohort, 1984-2001); site shift is expected.",
+    "100 Hz inputs: fine interval detail below 10 ms is not represented.",
+    "Multi-label superclasses; paediatric ECGs and paced rhythms are under-represented.",
+    "The HYP class is weaker on the waveform model (0.866) than on the feature model (0.893).",
+    "Image/PDF inputs go through digitisation; interval-based criteria are withheld unless a 1 mV calibration pulse is found."
+  ]
+}

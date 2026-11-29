@@ -1,0 +1,41 @@
+{
+  "model": "cnn-1d-resnet",
+  "version": "1.0.0",
+  "parameters": 1174437,
+  "best_epoch": 12,
+  "dataset": "PTB-XL 1.0.3 (100 Hz records100), raw 12-lead waveform",
+  "folds": {
+    "train": "1-8",
+    "val": "9",
+    "test": "10"
+  },
+  "classes": {
+    "NORM": {
+      "auroc_test": 0.9409,
+      "auroc_test_uncalibrated": 0.9417,
+      "n_positive_test": 954
+    },
+    "MI": {
+      "auroc_test": 0.938,
+      "auroc_test_uncalibrated": 0.9384,
+      "n_positive_test": 415
+    },
+    "STTC": {
+      "auroc_test": 0.9354,
+      "auroc_test_uncalibrated": 0.9358,
+      "n_positive_test": 506
+    },
+    "CD": {
+      "auroc_test": 0.9154,
+      "auroc_test_uncalibrated": 0.917,
+      "n_positive_test": 496
+    },
+    "HYP": {
+      "auroc_test": 0.8657,
+      "auroc_test_uncalibrated": 0.8673,
+      "n_positive_test": 222
+    }
+  },
+  "macro_auroc_test": 0.9191,
+  "eval_seconds": 10.4
+}
