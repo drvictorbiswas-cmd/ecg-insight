@@ -1,0 +1,104 @@
+{
+  "classes": {
+    "NORM": {
+      "n_positive_test": 954,
+      "auroc_val": 0.94,
+      "auroc_test": 0.9307,
+      "auroc_test_uncalibrated": 0.9318,
+      "auprc_test": 0.8866,
+      "f1_test_at_0.5": 0.8405,
+      "precision_test_at_0.5": 0.7989,
+      "recall_test_at_0.5": 0.8868,
+      "brier_test": 0.1039,
+      "ece_test": 0.0228,
+      "train_seconds": 46.3,
+      "auroc_test_ci95": [
+        0.9205,
+        0.9402
+      ]
+    },
+    "MI": {
+      "n_positive_test": 415,
+      "auroc_val": 0.9323,
+      "auroc_test": 0.9179,
+      "auroc_test_uncalibrated": 0.9198,
+      "auprc_test": 0.7241,
+      "f1_test_at_0.5": 0.6542,
+      "precision_test_at_0.5": 0.7372,
+      "recall_test_at_0.5": 0.588,
+      "brier_test": 0.0851,
+      "ece_test": 0.0137,
+      "train_seconds": 52.6,
+      "auroc_test_ci95": [
+        0.9051,
+        0.9304
+      ]
+    },
+    "STTC": {
+      "n_positive_test": 506,
+      "auroc_val": 0.9168,
+      "auroc_test": 0.9158,
+      "auroc_test_uncalibrated": 0.9168,
+      "auprc_test": 0.7598,
+      "f1_test_at_0.5": 0.7159,
+      "precision_test_at_0.5": 0.7329,
+      "recall_test_at_0.5": 0.6996,
+      "brier_test": 0.093,
+      "ece_test": 0.0174,
+      "train_seconds": 15.6,
+      "auroc_test_ci95": [
+        0.9034,
+        0.9271
+      ]
+    },
+    "CD": {
+      "n_positive_test": 496,
+      "auroc_val": 0.9094,
+      "auroc_test": 0.8894,
+      "auroc_test_uncalibrated": 0.8907,
+      "auprc_test": 0.7534,
+      "f1_test_at_0.5": 0.694,
+      "precision_test_at_0.5": 0.7454,
+      "recall_test_at_0.5": 0.6492,
+      "brier_test": 0.0962,
+      "ece_test": 0.0174,
+      "train_seconds": 14.2,
+      "auroc_test_ci95": [
+        0.8708,
+        0.9052
+      ]
+    },
+    "HYP": {
+      "n_positive_test": 222,
+      "auroc_val": 0.92,
+      "auroc_test": 0.8932,
+      "auroc_test_uncalibrated": 0.8978,
+      "auprc_test": 0.5621,
+      "f1_test_at_0.5": 0.5286,
+      "precision_test_at_0.5": 0.669,
+      "recall_test_at_0.5": 0.4369,
+      "brier_test": 0.0605,
+      "ece_test": 0.022,
+      "train_seconds": 13.4,
+      "auroc_test_ci95": [
+        0.8692,
+        0.917
+      ]
+    }
+  },
+  "protocol": {
+    "train_folds": [
+      1,
+      8
+    ],
+    "val_fold": 9,
+    "test_fold": 10
+  },
+  "n_train": 17418,
+  "n_val": 2183,
+  "n_test": 2198,
+  "n_features": 139,
+  "model": "HistGradientBoosting per superclass + isotonic calibration",
+  "macro_auroc_test": 0.9094,
+  "macro_auroc_val": 0.9237
+}
