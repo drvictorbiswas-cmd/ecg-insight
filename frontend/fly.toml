@@ -1,0 +1,35 @@
+# Fly.io app definition for the ECG Insight web frontend.
+# Deploy from the frontend/ directory:  fly deploy
+#
+# ECG_API_URL is a BUILD arg, not a runtime env var: Next.js bakes `rewrites()`
+# into the routes manifest, so the proxy target is fixed at image build time.
+# Point it at the API app's public hostname.
+app = "ecg-insight-web"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+  [build.args]
+    ECG_API_URL = "https://ecg-insight-api.fly.dev"
+
+[env]
+  PORT = "3000"
+  NODE_ENV = "production"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "20s"
+    method = "GET"
+    path = "/"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"
