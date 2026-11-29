@@ -1,0 +1,56 @@
+{
+  "n_records": 30,
+  "n_evaluated": 30,
+  "failures": 0,
+  "degradation": "standard",
+  "seconds": 70.4,
+  "per_lead_correlation_median": {
+    "I": 0.112,
+    "II": 0.022,
+    "III": 0.389,
+    "aVR": -0.011,
+    "aVL": 0.008,
+    "aVF": 0.026,
+    "V1": -0.041,
+    "V2": -0.09,
+    "V3": -0.051,
+    "V4": 0.009,
+    "V5": -0.028,
+    "V6": 0.008
+  },
+  "per_lead_mae_median_mv": {
+    "I": 0.1,
+    "II": 0.131,
+    "III": 0.086,
+    "aVR": 0.105,
+    "aVL": 0.099,
+    "aVF": 0.084,
+    "V1": 0.131,
+    "V2": 0.223,
+    "V3": 0.208,
+    "V4": 0.188,
+    "V5": 0.216,
+    "V6": 0.162
+  },
+  "lead_ii_correlation_median": 0.022,
+  "hr_mae_bpm": 4.43,
+  "hr_within_5bpm_pct": 55.2,
+  "quality_median": 0.68,
+  "accepted_pct": 93.3,
+  "auroc_digitised": {
+    "NORM": 0.4392,
+    "MI": 0.5937,
+    "STTC": 0.6506,
+    "CD": 0.625,
+    "HYP": 0.8704
+  },
+  "auroc_clean_same_subset": {
+    "NORM": 0.9021,
+    "MI": 0.9271,
+    "STTC": 0.9375,
+    "CD": 0.9125,
+    "HYP": 0.9877
+  },
+  "macro_auroc_digitised": 0.6358,
+  "macro_auroc_clean_same_subset": 0.9334
+}
