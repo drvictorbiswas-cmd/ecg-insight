@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* ECG Insight design tokens */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-2: #fbfcfd;
+  --surface-glass: rgba(255, 255, 255, 0.72);
+  --border: #e2e6ec;
+  --border-strong: #cfd6e0;
+  --text: #0d1520;
+  --text-muted: #56606f;
+  --accent: #0b6b5b;
+  --accent-strong: #08544a;
+  --accent-soft: #e7f4f0;
+  --on-accent: #ffffff;
+  --clinical-ok: #0f7b5f;
+  --clinical-info: #1d4ed8;
+  --clinical-watch: #9a5b00;
+  --clinical-urgent: #b4231f;
+  --clinical-unknown: #4a5260;
+  --grid-major: #e8c9c9;
+  --grid-minor: #f3e1e1;
+  --wave: #0d1520;
+  --wave-overlay: #0b6b5b;
+  --shadow-card: 0 1px 2px rgba(9, 20, 32, 0.04), 0 12px 32px -20px rgba(9, 20, 32, 0.25);
+  --shadow-float: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 18px 48px -24px rgba(9, 20, 32, 0.28);
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --dur-micro: 200ms;
+  --dur-base: 280ms;
+  --dur-page: 400ms;
+}
+
+.dark {
+  --bg: #0a0e14;
+  --surface: #111722;
+  --surface-2: #0e141d;
+  --surface-glass: rgba(23, 31, 44, 0.62);
+  --border: #242e3d;
+  --border-strong: #344154;
+  --text: #eef2f7;
+  --text-muted: #9aa6b6;
+  --accent: #39d3ae;
+  --accent-strong: #6ee7c8;
+  --accent-soft: #0e2a26;
+  --on-accent: #04211b;
+  --clinical-ok: #3dd9a8;
+  --clinical-info: #93b4ff;
+  --clinical-watch: #f5b94d;
+  --clinical-urgent: #ff8a85;
+  --clinical-unknown: #b4bdcb;
+  --grid-major: #3a2a2e;
+  --grid-minor: #2a2024;
+  --wave: #e8eef6;
+  --wave-overlay: #39d3ae;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 40px -24px rgba(0, 0, 0, 0.7);
+  --shadow-float: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 24px 60px -30px rgba(0, 0, 0, 0.9);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-ok: var(--clinical-ok);
+  --color-info: var(--clinical-info);
+  --color-watch: var(--clinical-watch);
+  --color-urgent: var(--clinical-urgent);
+  --color-unknown: var(--clinical-unknown);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-mono-plex), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-deva: var(--font-noto-deva), var(--font-inter), sans-serif;
+}
+
+* { border-color: var(--border); }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+html.dark { color-scheme: dark; }
+body { background: var(--bg); color: var(--text); font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif; font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0; background: radial-gradient(52rem 32rem at 8% -10%, color-mix(in oklab, var(--accent) 9%, transparent), transparent 70%), radial-gradient(40rem 26rem at 92% 4%, color-mix(in oklab, var(--clinical-info) 5%, transparent), transparent 72%); }
+::selection { background: color-mix(in oklab, var(--accent) 26%, transparent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.num { font-family: var(--font-mono-plex), ui-monospace, monospace; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-card); }
+.glass { background: var(--surface-glass); backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%); box-shadow: var(--shadow-float); border: 1px solid color-mix(in oklab, var(--border) 80%, transparent); }
+.skeleton { background: linear-gradient(90deg, color-mix(in oklab, var(--text-muted) 8%, transparent) 0%, color-mix(in oklab, var(--text-muted) 18%, transparent) 40%, color-mix(in oklab, var(--text-muted) 8%, transparent) 80%); background-size: 380px 100%; animation: shimmer 1.4s linear infinite; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; } }
+html[lang="hi"] body { font-family: var(--font-noto-deva), var(--font-inter), sans-serif; line-height: 1.65; }
