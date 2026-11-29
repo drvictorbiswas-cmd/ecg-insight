@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# build output
+.next/
+out/
+dist/
+
+# local logs and scratch data (the dataset lives in /tmp by design)
+logs/
+*.log
+
+# environment
+.env
+.env.local
+.dev.vars
+
+# os noise
+.DS_Store

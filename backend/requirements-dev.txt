@@ -1,0 +1,3 @@
+# Extra packages needed only to run the test suite (starlette's TestClient).
+-r requirements.txt
+httpx==0.27.2
