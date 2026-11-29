@@ -1,0 +1,17 @@
+# ECG Insight backend — pinned for reproducibility
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+numpy<2
+scipy==1.14.1
+opencv-python-headless==4.10.0.84
+wfdb==4.1.2
+pyedflib==0.1.38
+pymupdf==1.24.14
+reportlab==4.2.5
+scikit-learn==1.5.2
+pandas==2.2.3
+joblib==1.4.2
+# Waveform superclass model (1-D ResNet) served through ONNX Runtime on CPU.
+onnxruntime==1.20.1
+# Only needed to re-export the CNN: pip install onnx==1.17.0 torch==2.5.1
